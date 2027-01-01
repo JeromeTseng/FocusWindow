@@ -1,8 +1,48 @@
 {
-    "latestTag":  "v1.4.7",
+    "latestTag":  "v1.4.8",
     "latestDownloadUrl":  "https://dl.jinribeiwang.icu/latest/FocusWindow.exe",
-    "generatedAt":  "2026-12-31T09:05:39Z",
+    "generatedAt":  "2027-01-01T16:26:07Z",
     "releases":  [
+                     {
+                         "tag":  "v1.4.8",
+                         "name":  "Focus Window v1.4.8",
+                         "publishedAt":  "2027-01-01T16:26:00Z",
+                         "date":  "2027-01-01",
+                         "url":  "https://github.com/Oct1AtJoe/FocusWindow/releases/tag/v1.4.8",
+                         "license":  "proprietary",
+                         "asset":  {
+                                       "name":  "FocusWindow.exe",
+                                       "size":  2496000,
+                                       "sha256":  "1db28f46757a54edf5377ab3fbefdd3ff762953b3d475adf9369a114105a5a75",
+                                       "downloadUrl":  "https://github.com/Oct1AtJoe/FocusWindow/releases/download/v1.4.8/FocusWindow.exe"
+                                   },
+                         "sections":  [
+                                          {
+                                              "title":  "核心更新",
+                                              "items":  [
+                                                            "微信 4.x 任意副屏统一升级无框顶层贴合模式（#42）：修复副屏（含同 DPI / 异 DPI 与正负坐标）无法预览单个视频、无法拖选聊天文字以及头像偶发掉图/退化纯色的问题；补齐副屏四边实时缩放、右上角三键接管（最大化/还原单步无跳动、无误缩放光标）、8 DIP 外圆角、在顶层微信上拖入其他窗口、主副屏切屏遮帧防闪烁，以及任务栏最小化不弹回与恢复动画衔接。",
+                                                            "钉钉切换为独立顶层贴合模式：改用无 Owner 顶层贴合与双向 Z 序/置顶同步，修复话题浮层无法正常显示和交互的问题。",
+                                                            "双微信切号响应性优化：优化侧栏切号调度与非阻塞探活，修复单号短暂阻塞导致切号卡死的问题。"
+                                                        ]
+                                          },
+                                          {
+                                              "title":  "问题修复与优化",
+                                              "items":  [
+                                                            "自动隐藏任务栏托盘采样修复（#47）：忽略屏幕边缘离屏隐藏的自动隐藏任务栏区域，修复假闪烁与假红点。",
+                                                            "QQ 输入法候选框修复：修复窗口部分出屏或边缘有小窗遮挡时 TSF 脉冲失败及候选框飘到左上角的问题。",
+                                                            "微信切企业微信瞬态防闪黑：延迟关闭宿主玻璃效果至切号幕布与画面切换完成，消除瞬态闪黑。",
+                                                            "微信 3.9 更新弹窗过滤与 3.9/4.1 头像回退：过滤微信 3.9/4.x 升级弹窗，并补齐微信 3.9 与 4.0/4.1 头像识别回退。",
+                                                            "文档与预览图刷新：精简 README 并更新预览图。"
+                                                        ]
+                                          },
+                                          {
+                                              "title":  "已知边界",
+                                              "items":  [
+                                                            "副屏兼容模式下，悬停任务栏 FocusWindow 图标时的实时缩略图仅显示宿主框架/侧栏区域（不含独立顶层微信画面），属 Windows DWM 合成机制固有边界。"
+                                                        ]
+                                          }
+                                      ]
+                     },
                      {
                          "tag":  "v1.4.7",
                          "name":  "Focus Window v1.4.7",
